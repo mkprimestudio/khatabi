@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102b25">
+<meta name="description" content="خطابي — منصة عربية للنماذج الرسمية ودليل المعاملات السعودية.">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<title>خطابي | نماذج ودليل المعاملات</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="top-inner">
+    <a class="brand" href="#top" aria-label="خطابي - الصفحة الرئيسية">
+      <span class="logo" aria-hidden="true"><span>خ</span></span>
+      <span class="brand-copy"><strong>خطابي</strong><small>مساحتك لإنجاز معاملاتك بثقة</small></span>
+    </a>
+    <div class="top-meta"><span class="secure-dot"></span><span>بياناتك محفوظة على جهازك</span></div>
+  </div>
+  <div class="indep-bar" role="note"><strong>تطبيق مستقل</strong> — خطابي ليس تابعاً لأي جهة حكومية ولا يمثلها. المعلومات ملخّصة من صفحات رسمية، ومصدر كل معلومة مذكور في صفحتها.</div>
+  <nav class="tabs" id="tabs" aria-label="التنقل الرئيسي">
+    <button class="tab is-on" data-tab="templates" type="button" aria-current="page"><span class="tab-icon">▤</span>النماذج</button>
+    <button class="tab" data-tab="guides" type="button"><span class="tab-icon">▧</span>الدليل</button>
+    <button class="tab" data-tab="favs" type="button"><span class="tab-icon">☆</span>المفضلة</button>
+    <button class="tab" data-tab="calc" type="button"><span class="tab-icon">▦</span>الحاسبة</button>
+    <button class="tab" data-tab="sources" type="button"><span class="tab-icon">⌘</span>المصادر</button>
+  </nav>
+</header>
+<main id="view" class="view" tabindex="-1" aria-live="polite"></main>
+<footer class="foot">
+  <div class="foot-main"><span class="foot-mark">خ</span><p>خطابي تطبيق مستقل غير تابع لأي جهة حكومية ولا يمثلها. المعلومات ملخّصة من الصفحات الرسمية، وآخر مراجعة لها <strong id="checked-date">8 ديسمبر 2026</strong>. راجع المصدر الرسمي قبل التقديم لأن الرسوم والشروط قد تتغير. بياناتك تُحفظ محلياً على جهازك.</p></div>
+  <div class="foot-links">
+    <a href="#sources" data-tab="sources">المصادر الرسمية</a>
+    <span class="foot-sep">•</span>
+    <a href="privacy" target="_blank" rel="noopener">سياسة الخصوصية</a>
+    <span class="foot-sep">•</span>
+    <a href="privacy-en" target="_blank" rel="noopener">Privacy Policy</a>
+    <span class="foot-sep">•</span>
+    <span class="foot-credit">خطابي من تطوير MK Prime Studio</span>
+  </div>
+</footer>
+<script src="vendor/html2canvas.min.js"></script>
+<script src="vendor/jspdf.umd.min.js"></script>
+<script src="data-templates.js"></script>
+<script src="data-templates2.js"></script>
+<script src="data-templates3.js"></script>
+<script src="data-guides.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

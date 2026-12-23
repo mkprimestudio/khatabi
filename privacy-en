@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102b25">
+<meta name="description" content="Khatabi privacy policy: no accounts, no data collection, everything you save stays on your own device.">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<title>Privacy Policy | Khatabi</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="ltr">
+<header class="top" id="top">
+  <div class="top-inner">
+    <a class="brand" href="./" aria-label="Khatabi home">
+      <span class="logo" aria-hidden="true"><span>خ</span></span>
+      <span class="brand-copy"><strong>Khatabi</strong><small>Official letters and procedure guides, offline</small></span>
+    </a>
+    <div class="top-meta"><span class="secure-dot"></span><span>Your data stays on your device</span></div>
+  </div>
+</header>
+
+<main class="view policy">
+  <div class="section-heading">
+    <div><span class="eyebrow muted-eyebrow">Privacy</span><h2>Privacy Policy</h2><p>Last updated: 5 December 2026</p></div>
+  </div>
+
+  <article class="gdetail policy-body">
+    <p class="gsum">Khatabi is an Arabic-first app for preparing formal letters and reading a guide to common Saudi government procedures. It works offline. This page describes exactly what the app does with your data.</p>
+    <p class="policy-id"><strong>App name:</strong> Khatabi: Templates &amp; Procedures. <strong>Developer:</strong> MK Prime Studio. <strong>Contact:</strong> <a href="mailto:mkprimestudio@gmail.com">mkprimestudio@gmail.com</a>.</p>
+
+    <h3>1. No account, no sign-in</h3>
+    <p>There is no user account and no sign-in. We do not ask for your name, email address or phone number to use the app, and the app does not need an internet connection to work.</p>
+
+    <h3>2. We do not collect, transmit or share any data</h3>
+    <p>The app does not collect any data about you, does not send any data anywhere, and does not share it with anyone. There is no analytics, no tracking and no advertising, and the app makes no requests to any external domain. Even the typeface (IBM Plex Sans Arabic) is bundled inside the app rather than loaded from a third-party service.</p>
+
+    <h3>3. What you save stays on your device</h3>
+    <p>Anything you type or save in the app is stored in your browser or app storage on your own device only (localStorage), and is not sent anywhere:</p>
+    <ul class="list">
+      <li>Your form data and letter drafts.</li>
+      <li>Favourites (templates and guides you starred).</li>
+      <li>Per-procedure checklists you ticked.</li>
+      <li>The signature you draw, if you choose to save it.</li>
+    </ul>
+    <p>We cannot see any of it, and there is no server that holds a copy.</p>
+
+    <h3>4. Export and printing happen on your device</h3>
+    <p>PDF files are generated inside the app on your device, and printing uses your device's own print system. No document is uploaded anywhere or leaves your device.</p>
+
+    <h3>5. Links to official government sites</h3>
+    <p>The guide contains links to official government websites such as hrsd.gov.sa and moj.gov.sa. Those links open in your own browser outside the app and are governed by those authorities' own privacy policies. We do not control those sites and cannot see what they do; please review their policies.</p>
+
+    <h3>6. Deleting your data</h3>
+    <p>Clearing the app's data in your device settings, or uninstalling the app, deletes everything you saved: drafts, favourites, checklists and your signature. We keep no backup, so this data cannot be recovered afterwards.</p>
+
+    <h3>7. Important: what this app is</h3>
+    <p>Khatabi is a document-preparation aid and a guide to published procedures. It is not an official government service, does not represent any government body, and does not issue official documents on your behalf. The guide is built from official pages as reviewed on the date above; fees and conditions change, so check the official source before you apply. The end-of-service benefit calculator gives an estimate for guidance only and is not legal advice or a binding figure.</p>
+
+    <h3>8. Children</h3>
+    <p>The app is not directed at children under 13, and it collects no data about them, because it collects no data about any user.</p>
+
+    <h3>9. Changes to this policy</h3>
+    <p>If what the app does with your data changes, this page will be updated and the last-updated date above will change.</p>
+
+    <h3>10. Contact</h3>
+    <p>For any privacy question: <a href="mailto:mkprimestudio@gmail.com">mkprimestudio@gmail.com</a><br>Developer: MK Prime Studio.</p>
+  </article>
+
+  <p class="policy-back"><a href="./">Back to the app</a> · <a href="privacy">النسخة العربية</a></p>
+</main>
+
+<footer class="foot">
+  <div class="foot-main"><span class="foot-mark">خ</span><p>Khatabi by MK Prime Studio. Your data stays on your device.</p></div>
+</footer>
+</body>
+</html>
